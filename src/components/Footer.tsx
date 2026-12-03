@@ -83,6 +83,7 @@ export default function Footer({ currentPath = '/', navigate }: FooterProps) {
                 {label}
               </a>
             ))}
+            <a href="/privacidad">Privacidad</a>
           </nav>
         </div>
       </div>

@@ -1,0 +1,395 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Política de Privacidad y Eliminación de Datos — MLSitesLab.AI</title>
+    <meta
+      name="description"
+      content="Política de Privacidad, tratamiento de datos personales e instrucciones de eliminación de datos de MLSitesLab.AI y sus integraciones con la Plataforma de WhatsApp Business (Meta Cloud API)."
+    />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://mlsiteslab.com/privacidad" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --bg-dark: #050908;
+        --bg-card: #0c1510;
+        --text-primary: #eef3ee;
+        --text-secondary: #9bb5a2;
+        --text-muted: #688270;
+        --accent: #0fcb54;
+        --border: rgba(15, 203, 84, 0.16);
+      }
+
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      html {
+        scroll-behavior: smooth;
+      }
+
+      body {
+        background: var(--bg-dark);
+        color: var(--text-primary);
+        font-family: 'Inter', system-ui, -apple-system, sans-serif;
+        line-height: 1.7;
+        -webkit-font-smoothing: antialiased;
+      }
+
+      a {
+        color: var(--accent);
+        text-decoration: none;
+      }
+
+      a:hover {
+        text-decoration: underline;
+      }
+
+      .topbar {
+        border-bottom: 1px solid var(--border);
+        background: rgba(5, 9, 8, 0.9);
+        backdrop-filter: blur(10px);
+        position: sticky;
+        top: 0;
+        z-index: 10;
+      }
+
+      .topbar-inner {
+        max-width: 920px;
+        margin: 0 auto;
+        padding: 1rem 1.5rem;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 1rem;
+      }
+
+      .brand {
+        font-family: 'Space Grotesk', system-ui, sans-serif;
+        font-size: 1.15rem;
+        font-weight: 700;
+        color: var(--text-primary);
+        letter-spacing: -0.02em;
+      }
+
+      .brand span {
+        color: var(--accent);
+      }
+
+      .back-link {
+        font-size: 0.9rem;
+        color: var(--text-secondary);
+        border: 1px solid var(--border);
+        padding: 0.45rem 0.9rem;
+        border-radius: 999px;
+        transition: border-color 0.2s ease, color 0.2s ease;
+      }
+
+      .back-link:hover {
+        border-color: var(--accent);
+        color: var(--text-primary);
+        text-decoration: none;
+      }
+
+      main {
+        max-width: 920px;
+        margin: 0 auto;
+        padding: 3rem 1.5rem 5rem;
+      }
+
+      .hero {
+        margin-bottom: 2.5rem;
+        padding-bottom: 1.75rem;
+        border-bottom: 1px solid var(--border);
+      }
+
+      .badge {
+        display: inline-block;
+        font-size: 0.78rem;
+        font-weight: 600;
+        text-transform: uppercase;
+        letter-spacing: 0.08em;
+        color: var(--accent);
+        background: rgba(15, 203, 84, 0.1);
+        border: 1px solid var(--border);
+        border-radius: 999px;
+        padding: 0.3rem 0.8rem;
+        margin-bottom: 1rem;
+      }
+
+      h1 {
+        font-family: 'Space Grotesk', system-ui, sans-serif;
+        font-size: clamp(1.9rem, 4vw, 2.6rem);
+        line-height: 1.18;
+        margin-bottom: 0.85rem;
+        letter-spacing: -0.02em;
+      }
+
+      .meta {
+        color: var(--text-muted);
+        font-size: 0.92rem;
+      }
+
+      .card {
+        background: var(--bg-card);
+        border: 1px solid var(--border);
+        border-radius: 16px;
+        padding: 1.75rem;
+        margin-bottom: 1.5rem;
+      }
+
+      h2 {
+        font-family: 'Space Grotesk', system-ui, sans-serif;
+        font-size: 1.28rem;
+        color: var(--text-primary);
+        margin-bottom: 0.85rem;
+      }
+
+      p {
+        color: var(--text-secondary);
+        margin-bottom: 0.9rem;
+      }
+
+      p:last-child {
+        margin-bottom: 0;
+      }
+
+      ul,
+      ol {
+        color: var(--text-secondary);
+        padding-left: 1.35rem;
+        margin-bottom: 0.9rem;
+      }
+
+      li {
+        margin-bottom: 0.45rem;
+      }
+
+      strong {
+        color: var(--text-primary);
+        font-weight: 600;
+      }
+
+      .highlight-box {
+        background: rgba(15, 203, 84, 0.07);
+        border-left: 3px solid var(--accent);
+        padding: 1rem 1.25rem;
+        border-radius: 0 10px 10px 0;
+        margin-top: 1rem;
+      }
+
+      .footer {
+        border-top: 1px solid var(--border);
+        padding: 2rem 1.5rem;
+        text-align: center;
+        color: var(--text-muted);
+        font-size: 0.88rem;
+      }
+    </style>
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="topbar-inner">
+        <a href="/" class="brand">ML<span>SitesLab</span>.AI</a>
+        <a href="/" class="back-link">← Volver al inicio</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <span class="badge">Privacidad &amp; Cumplimiento Meta WhatsApp Business</span>
+        <h1>Política de Privacidad y Eliminación de Datos</h1>
+        <p class="meta">
+          Última actualización: 2 de diciembre de 2026 · Responsable: MLSitesLab.AI (Uruguay)
+        </p>
+      </section>
+
+      <article class="card">
+        <h2>1. Responsable del Tratamiento y Alcance</h2>
+        <p>
+          La presente Política de Privacidad regula el tratamiento de datos personales realizado por
+          <strong>MLSitesLab.AI</strong> (titular: <strong>Mauricio López</strong>, con domicilio en Uruguay, correo
+          electrónico <a href="mailto:mlsiteslab.ai@gmail.com">mlsiteslab.ai@gmail.com</a> y teléfono
+          <a href="tel:+59893635208">+598 93 635 208</a>) a través de:
+        </p>
+        <ul>
+          <li>El sitio web oficial <a href="https://mlsiteslab.com">https://mlsiteslab.com</a> y sus subdominios.</li>
+          <li>
+            Las aplicaciones, agentes conversacionales y automatizaciones conectadas a la
+            <strong>Plataforma de WhatsApp Business (Meta Cloud API)</strong>, incluyendo integraciones en modo
+            <strong>Coexistencia</strong>, operadas para <strong>MLSitesLab.AI</strong> y para empresas clientes
+            autorizadas que utilizan nuestra tecnología de atención al cliente y gestión de pedidos (entre ellas,
+            <strong>Distribuidora Del Sur</strong> y demás clientes con contrato vigente).
+          </li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <h2>2. Datos Personales que Recopilamos</h2>
+        <p>Recopilamos exclusivamente los datos necesarios para prestar el servicio solicitado por el usuario:</p>
+        <ul>
+          <li>
+            <strong>Datos de contacto web:</strong> nombre, correo electrónico, número de teléfono y mensajes enviados
+            voluntariamente mediante formularios, demostraciones interactivas o contacto directo en el sitio.
+          </li>
+          <li>
+            <strong>Datos procesados vía WhatsApp Business Platform (Meta Cloud API):</strong>
+            <ul>
+              <li>Número de teléfono de WhatsApp y nombre de perfil público configurado por el usuario.</li>
+              <li>
+                Contenido de los mensajes entrantes y salientes (texto, notas de voz transcritas, imágenes o documentos
+                compartidos voluntariamente durante la consulta o pedido).
+              </li>
+              <li>
+                Datos operativos proporcionados por el usuario para gestionar compras o entregas (nombre del comercio,
+                productos solicitados, dirección de entrega o horario preferido).
+              </li>
+              <li>
+                Metadatos técnicos de mensajería enviados por Meta (identificadores de mensaje, marcas de tiempo,
+                estados de entrega/lectura y ecos de conversación entre la aplicación WhatsApp Business del comercio y
+                la Cloud API para coordinar la atención humana).
+              </li>
+            </ul>
+          </li>
+        </ul>
+        <p>
+          No solicitamos ni almacenamos contraseñas, datos bancarios sensibles ni información personal ajena a la
+          conversación iniciada o autorizada por el usuario.
+        </p>
+      </article>
+
+      <article class="card">
+        <h2>3. Finalidad del Tratamiento</h2>
+        <p>Utilizamos los datos personales únicamente para:</p>
+        <ul>
+          <li>Responder consultas comerciales, brindar soporte y gestionar pedidos o turnos solicitados por WhatsApp.</li>
+          <li>
+            Permitir la derivación fluida a un representante humano del comercio cuando el usuario lo requiere o cuando
+            el comercio responde directamente desde su aplicación de WhatsApp Business.
+          </li>
+          <li>Enviar notificaciones transaccionales o seguimiento estrictamente relacionados con solicitudes activas.</li>
+          <li>Garantizar la seguridad, continuidad operativa, prevención de abuso y diagnóstico técnico del sistema.</li>
+        </ul>
+        <p>
+          <strong>Compromiso de no comercialización:</strong> MLSitesLab.AI <strong>no vende, alquila ni comparte</strong>
+          datos personales ni historiales de mensajería con terceros con fines publicitarios o ajenos al servicio
+          contratado.
+        </p>
+      </article>
+
+      <article class="card">
+        <h2>4. Proveedores Tecnológicos y Transferencia Segura</h2>
+        <p>
+          Para operar las automatizaciones de forma confiable y segura, los datos estrictamente necesarios pueden
+          procesarse a través de proveedores de infraestructura bajo protocolos cifrados (HTTPS/TLS):
+        </p>
+        <ul>
+          <li><strong>Meta Platforms, Inc.</strong> (WhatsApp Business Cloud API para el transporte oficial de mensajes).</li>
+          <li><strong>Infraestructura en la nube y bases de datos</strong> (servidores dedicados, PostgreSQL/Supabase y motores de flujos como n8n con aislamiento por cliente).</li>
+          <li>
+            <strong>Proveedores de procesamiento de lenguaje natural / IA</strong> (como OpenAI API) utilizados
+            exclusivamente para interpretar consultas y redactar respuestas operativas, bajo políticas de API que no
+            emplean datos de clientes para entrenar modelos públicos.
+          </li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <h2>5. Conservación y Seguridad de la Información</h2>
+        <p>
+          Conservamos los registros de conversación y datos de contacto únicamente durante el tiempo necesario para
+          cumplir con la atención comercial, la trazabilidad de pedidos y las obligaciones legales vigentes.
+        </p>
+        <p>
+          Implementamos medidas técnicas y organizativas acordes a la industria: cifrado en tránsito (TLS/HTTPS),
+          autenticación por tokens de acceso con permisos mínimos, control de acceso restringido y copias de resguardo
+          seguras.
+        </p>
+      </article>
+
+      <article class="card" id="eliminacion-de-datos">
+        <h2>6. Derechos del Usuario e Instrucciones de Eliminación de Datos (Data Deletion)</h2>
+        <p>
+          De conformidad con la <strong>Ley N.º 18.331 de Protección de Datos Personales de la República Oriental del Uruguay</strong>
+          y las <strong>Políticas de Plataforma de Meta</strong>, cualquier persona puede solicitar en todo momento el
+          acceso, rectificación, actualización o <strong>eliminación definitiva (supresión)</strong> de sus datos
+          personales y del historial asociado a nuestras integraciones de WhatsApp.
+        </p>
+        <div class="highlight-box">
+          <p><strong>Cómo solicitar la eliminación de tus datos personales:</strong></p>
+          <ol>
+            <li>
+              Enviá un correo electrónico a <a href="mailto:mlsiteslab.ai@gmail.com">mlsiteslab.ai@gmail.com</a> con el
+              asunto <strong>"Eliminación de datos personales"</strong>, indicando tu número de WhatsApp (con código de
+              país) y, si corresponde, el nombre del comercio con el que interactuaste; <strong>o</strong>
+            </li>
+            <li>
+              Escribí directamente en el mismo chat de WhatsApp indicando que deseás la eliminación de tus datos y la
+              baja de comunicaciones.
+            </li>
+          </ol>
+          <p>
+            <strong>Plazo de respuesta:</strong> Verificaremos tu titularidad y eliminaremos tus datos y registros de
+            conversación de nuestras bases de datos activas en un plazo máximo de <strong>5 días hábiles</strong>,
+            enviándote confirmación por escrito.
+          </p>
+        </div>
+      </article>
+
+      <article class="card">
+        <h2>7. Cookies y Tecnologías Web</h2>
+        <p>
+          El sitio web <code>mlsiteslab.com</code> utiliza únicamente recursos técnicos indispensables para su correcta
+          visualización y funcionamiento. No empleamos redes publicitarias invasivas ni perfilado con fines de
+          retargeting de terceros.
+        </p>
+      </article>
+
+      <article class="card" lang="en">
+        <h2>8. Privacy &amp; Data Deletion Summary (English — Meta Platform Compliance)</h2>
+        <p>
+          <strong>MLSitesLab.AI</strong> operates web and <strong>WhatsApp Business Platform (Meta Cloud API)</strong>
+          integrations, including Coexistence mode, for customer support and order management on behalf of authorized
+          businesses (such as Distribuidora Del Sur). We process only the minimum data required to deliver messaging
+          services (WhatsApp phone number, profile name, message content, and delivery metadata). We never sell user
+          data to third parties.
+        </p>
+        <p>
+          <strong>Data Deletion Request:</strong> To request permanent deletion of your data and chat records, email
+          <a href="mailto:mlsiteslab.ai@gmail.com">mlsiteslab.ai@gmail.com</a> with the subject
+          <strong>"Data Deletion Request"</strong> and your WhatsApp phone number, or request deletion directly in the
+          WhatsApp chat. Verified requests are completed within <strong>5 business days</strong>.
+        </p>
+      </article>
+
+      <article class="card">
+        <h2>9. Cambios en esta Política y Contacto</h2>
+        <p>
+          MLSitesLab.AI podrá actualizar esta Política de Privacidad para reflejar mejoras técnicas o cambios normativos.
+          Cualquier actualización será publicada en esta misma dirección (<a href="https://mlsiteslab.com/privacidad">https://mlsiteslab.com/privacidad</a>)
+          con su fecha de revisión.
+        </p>
+        <p>
+          Para consultas sobre privacidad o protección de datos, contactanos en
+          <a href="mailto:mlsiteslab.ai@gmail.com">mlsiteslab.ai@gmail.com</a> o al
+          <a href="tel:+59893635208">+598 93 635 208</a>.
+        </p>
+      </article>
+    </main>
+
+    <footer class="footer">
+      © 2026 MLSitesLab.AI — Todos los derechos reservados ·
+      <a href="/">Inicio</a> ·
+      <a href="/privacidad#eliminacion-de-datos">Eliminación de datos</a>
+    </footer>
+  </body>
+</html>
